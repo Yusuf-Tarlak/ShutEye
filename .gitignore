@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.pyc
+
+# PyInstaller
+build/
+dist/
+*.spec
+Shuteye.exe
+
+# Kullanıcı verisi (çalışma sırasında oluşur)
+zamanlama.txt
+ayarlar.json
